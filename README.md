@@ -1,12 +1,12 @@
 # Ingaria’s
 
-## Publish with GitHub Pages
-1. Extract this ZIP and upload **all files** to the root of your GitHub repository.
-2. Open **Settings → Pages**.
-3. Choose **Deploy from a branch**, select your main branch and `/ (root)`, then Save.
+GitHub Pages package for the updated Ingaria’s web app.
 
-## Add to iPhone Home Screen
-1. Open the published site in Safari.
-2. Tap Share → Add to Home Screen → Add.
+## Update your existing repository
+1. Extract this ZIP.
+2. Upload all files inside the extracted folder to the root of your existing repository.
+3. Replace/overwrite the existing files and commit the changes.
+4. GitHub Pages will publish the update if it is already enabled.
 
-Keep `index.html`, `manifest.json`, and all icon files together in the repository root.
+## iPhone Home Screen
+Open the published site in Safari, tap Share, then Add to Home Screen. Remove and re-add an existing shortcut if its old icon remains.

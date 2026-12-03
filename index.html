@@ -1,8 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover">
+<style>html,body{overscroll-behavior:none;background-color:#000}html:has(body.hook),html:has(body.land){overflow:hidden!important;height:100%}body.hook,body.land{position:fixed!important;inset:0;width:100%;height:100%;overflow:hidden!important;padding:0!important}*{overscroll-behavior-y:contain}html{touch-action:manipulation;-webkit-text-size-adjust:100%}html body input,html body textarea,html body select{font-size:16px!important}</style>
+<script>addEventListener("scroll",function(){if(document.body.classList.contains("hook")||document.body.classList.contains("land")){if(scrollY||scrollX)scrollTo(0,0)}},{passive:true});["gesturestart","gesturechange","gestureend"].forEach(function(t){document.addEventListener(t,function(e){e.preventDefault()},{passive:false})})</script>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#000000">
-<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="favicon.png"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="favicon.png"><link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-title" content="Ingaria’s">
 <title>Ingaria’s</title>
 <style>
