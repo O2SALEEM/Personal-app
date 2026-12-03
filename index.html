@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="theme-color" content="#000000">
-<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="favicon.png"><link rel="manifest" href="manifest.json">
 <meta name="apple-mobile-web-app-title" content="Ingaria’s">
 <title>Ingaria’s</title>
 <style>
@@ -2326,6 +2326,8 @@ html body #hk #hkl .hkbx{display:none!important}
 #sc3w{top:50%}
 #sc3::after{background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.25) 26%,transparent 38%,transparent 72%,rgba(0,0,0,.7)),radial-gradient(80% 60% at 8% 25%,rgba(255,205,140,.14),transparent 60%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(0,0,0,.5))}
 .sc3u{left:0;right:0}
+.sc3u{left:auto!important;right:12px!important;top:auto!important;flex-direction:column;align-items:stretch;gap:8px}
+.sc3u button{padding:10px 14px;min-width:78px}
 body.ftab{overflow:hidden;overscroll-behavior:none}
 body.ftab #fx,body.ftab #fxh,body.ftab #fxg{display:none!important}
 body.ftab #hk,body.ftab #hk .hkscr{pointer-events:none;overflow:hidden}
@@ -2360,7 +2362,7 @@ let PAD={ut:250,ub:130,ch:innerHeight};
 function refreshPad(){const c=hk.querySelector(".hkch"),d=hk.querySelector(".hkdock"),ch=innerHeight;
  const top=clamp(c?c.getBoundingClientRect().bottom+8:210,100,ch*.5),ub=clamp(d?ch-d.getBoundingClientRect().top+4:128,50,ch*.4);
  if(PAD.ut!=top+40||PAD.ub!=ub||PAD.ch!=ch){PAD={ut:top+40,ub:ub,ch:ch};dirty=1}
- el.querySelector(".sc3u").style.top=top+"px";el.querySelector(".sc3h").style.bottom=(ub+6)+"px"}
+ el.querySelector(".sc3u").style.bottom=(ub+38)+"px";el.querySelector(".sc3h").style.bottom=(ub+6)+"px"}
 let TBD={TW:1e4,TD:1e4};
 const zfit=()=>{const TD=Math.max(1,rows)*CZ+2*MG-(CZ-H),wf=(Math.min(innerWidth,520)-40)/(COLS*CX+30);
  return gath?clamp(Math.min(.95,wf,(PAD.ch-PAD.ut-PAD.ub)/TD),.3,1):clamp(Math.min(.86,wf),.55,1)};
