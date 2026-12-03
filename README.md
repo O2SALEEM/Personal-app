@@ -1,12 +1,16 @@
 # Ingaria’s
 
-GitHub Pages package for the updated Ingaria’s web app.
+GitHub Pages files for the Ingaria’s app.
 
-## Update your existing repository
+## Update an existing GitHub repository
 1. Extract this ZIP.
-2. Upload all files inside the extracted folder to the root of your existing repository.
-3. Replace/overwrite the existing files and commit the changes.
-4. GitHub Pages will publish the update if it is already enabled.
+2. Upload **all files inside the ZIP** to the root of your existing repository.
+3. Replace the older files when GitHub asks, then commit the changes.
+4. Wait for GitHub Pages to finish publishing.
 
-## iPhone Home Screen
-Open the published site in Safari, tap Share, then Add to Home Screen. Remove and re-add an existing shortcut if its old icon remains.
+## Add to iPhone Home Screen
+1. Open the published GitHub Pages website in Safari.
+2. Tap **Share** → **Add to Home Screen**.
+3. If the old icon remains, remove the old Home Screen shortcut and add it again.
+
+The app icon assets in this package are extracted from the icon embedded in the uploaded HTML file.
